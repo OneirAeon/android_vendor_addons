@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2016-2025 crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="config_bodyFontFamily" translatable="false">google-sans-flex</string>
+    <string name="config_bodyFontFamilyMedium" translatable="false">google-sans-flex-medium</string>
+    <string name="config_headlineFontFamily" translatable="false">google-sans-flex</string>
+    <string name="config_headlineFontFamilyMedium" translatable="false">google-sans-flex-medium</string>
+    <string name="config_lightFontFamily" translatable="false">@string/config_bodyFontFamily</string>
+    <string name="config_regularFontFamily" translatable="false">@string/config_bodyFontFamily</string>
+</resources>

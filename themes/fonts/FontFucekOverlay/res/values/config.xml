@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 OneirAeon
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="config_bodyFontFamily" translatable="false">fucek</string>
+    <string name="config_bodyFontFamilyMedium" translatable="false">fucek-medium</string>
+    <string name="config_headlineFontFamily" translatable="false">fucek</string>
+    <string name="config_headlineFontFamilyMedium" translatable="false">fucek-bold</string>
+    <string name="config_lightFontFamily" translatable="false">fucek-light</string>
+    <string name="config_regularFontFamily" translatable="false">fucek</string>
+</resources>

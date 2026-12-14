@@ -85,6 +85,8 @@ PRODUCT_PACKAGES += \
     ClockFontExotwoOverlay \
     ClockFontFibographyOverlay \
     ClockFontFifa2018Overlay \
+    ClockFontFucekOverlay \
+    ClockFontGoogleSansFlexOverlay \
     ClockFontFloorlightOverlay \
     ClockFontGautsMotelUpperRightOverlay \
     ClockFontGrandHotelOverlay \
@@ -146,6 +148,8 @@ PRODUCT_PACKAGES += \
     FontCoolstoryOverlay \
     FontExotwoOverlay \
     FontFifa2018Overlay \
+    FontFucekOverlay \
+    FontGoogleSansFlexOverlay \
     FontGrandHotelOverlay \
     FontHarmonySansOverlay \
     FontLatoOverlay \
